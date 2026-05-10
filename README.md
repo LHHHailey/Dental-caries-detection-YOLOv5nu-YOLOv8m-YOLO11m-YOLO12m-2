@@ -172,7 +172,7 @@ python object_detector.py
 Summary: `runs\compare\_compare_logs\summary_all.json`.
 
 ---
-![YOLOv8 牙齿检测结果](assets/yolov8_teeth_detection.png)
+![YOLOv8 web service result](caries_demo.png)
 
 ---
 
