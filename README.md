@@ -172,12 +172,7 @@ python object_detector.py
 Summary: `runs\compare\_compare_logs\summary_all.json`.
 
 ---
-
-## GitHub: `.gitignore` and large files
-
-If the web UI hides dotfiles when uploading, create `.gitignore` via **Add file → Create new file** on GitHub, or use `git add .gitignore` from a terminal.
-
-Default `.gitignore` ignores `runs/`, `logs/`, and `*.pt`. To publish **metrics only**, you can `git add -f runs/matrix_full_test/_logs/summary_matrix_test.json` and `analysis/*/summary.json` while keeping weights out of git. Prefer **Releases** or cloud storage for `.pt` files.
+![YOLOv8 牙齿检测结果](assets/yolov8_teeth_detection.png)
 
 ---
 
